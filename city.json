@@ -8,9 +8,9 @@
       {
         "id": 101,
         "name": "나마스까르",
-        "category": ["식당"],
+        "category": ["식당", "맛집"],
         "description": "현지 느낌 물씬 탄두리치킨의 풍미",
-        "address": "울산 남구 삼산중로48번길 11 2층",
+        "address": "울산 중구 젊음의거리 40-3",
         "hours": "11:00 - 22:00\n15:00 - 17:00 브레이크타임\n21:30 라스트오더 (주말 공휴일에는 브레이크타임 없습니다)",
         "closed": "",
         "extra_info": "",
@@ -20,7 +20,7 @@
         "id": 102,
         "name": "울산종갓집도서관",
         "category": ["도서관"],
-        "description": "",
+        "description": "다양한 자료와 함께하는 지역 도서관",
         "address": "울산광역시 중구 종가3길 29",
         "hours": "평일 일반자료실 1·2, 재미·열린마루 09:00 - 22:00\n평일 유아·어린이자료실 09:00 - 18:00\n주말 09:00 - 18:00",
         "closed": "매주 월요일 및 법정공휴일, 특별한 사유로 관장이 공고한 날",
@@ -37,6 +37,28 @@
         "closed": "매주 화요일",
         "extra_info": "",
         "img_src": "https://raw.githubusercontent.com/roseofparis2/my-city/main/spot3.png"
+      },
+      {
+        "id": 110,
+        "name": "메종 듀크",
+        "category": ["베이커리", "카페"],
+        "description": "전통 바게트로 만든 든든한 한 끼",
+        "address": "울산 중구 남외로 89-10 1층",
+        "hours": "매일 09:00 - 21:00",
+        "closed": "",
+        "extra_info": "배달의민족 및 쿠팡이츠 주문 가능\n재고 소진 시 마감",
+        "img_src": "https://raw.githubusercontent.com/roseofparis2/my-city/main/spot10.jpg"
+      },
+      {
+        "id": 111,
+        "name": "애너로빅커피랩 국가정원점",
+        "category": ["카페", "디저트"],
+        "description": "휘낭시에와 함께하는 완벽한 휴식",
+        "address": "울산 중구 명난로 124-1 1층 애너로빅",
+        "hours": "매일 11:00 - 19:00",
+        "closed": "",
+        "extra_info": "",
+        "img_src": "https://raw.githubusercontent.com/roseofparis2/my-city/main/spot11.jpg"
       }
     ]
   },
@@ -48,7 +70,7 @@
       {
         "id": 104,
         "name": "샤브르정원",
-        "category": ["식당"],
+        "category": ["식당", "맛집"],
         "description": "다양한 메뉴로 가득한 샤브샤브의 정석",
         "address": "울산 남구 수암로128번길 14 메디컬타워 4동 2층",
         "hours": "매일 11:00 - 21:20\n15:00 - 17:00 브레이크타임\n20:00 라스트오더",
@@ -77,6 +99,28 @@
         "closed": "",
         "extra_info": "",
         "img_src": "https://raw.githubusercontent.com/roseofparis2/my-city/main/spot6.jpg"
+      },
+      {
+        "id": 112,
+        "name": "라라 LP바",
+        "category": ["문화공간", "음악"],
+        "description": "사장님의 친절함이 더해지는 특별한 밤",
+        "address": "울산 남구 달삼로72번길 7-1 2층",
+        "hours": "19:00 - 다음 날 02:00",
+        "closed": "매주 일요일",
+        "extra_info": "",
+        "img_src": "https://raw.githubusercontent.com/roseofparis2/my-city/main/spot12.png"
+      },
+      {
+        "id": 113,
+        "name": "장생포고래문화마을",
+        "category": ["관광지", "체험"],
+        "description": "옛 장생포의 모습을 만나는 체험마을",
+        "address": "울산 남구 장생포고래로 271-1",
+        "hours": "매일 09:00 - 18:00",
+        "closed": "매주 월요일",
+        "extra_info": "",
+        "img_src": "https://raw.githubusercontent.com/roseofparis2/my-city/main/spot13.jpg"
       }
     ]
   },
@@ -117,7 +161,30 @@
         "closed": "매주 월요일",
         "extra_info": "",
         "img_src": "https://raw.githubusercontent.com/roseofparis2/my-city/main/spot9.jpg"
+      },
+      {
+        "id": 114,
+        "name": "울산대왕암돌짬뽕",
+        "category": ["식당", "맛집"],
+        "description": "누룽지의 구수함이 살아있는 돌판 짬뽕",
+        "address": "울산 동구 일산진5길 6 1층",
+        "hours": "11:00 - 21:00\n15:30 - 17:00 브레이크타임\n20:00 라스트오더",
+        "closed": "",
+        "extra_info": "",
+        "img_src": "https://raw.githubusercontent.com/roseofparis2/my-city/main/spot14.jpg"
+      },
+      {
+        "id": 115,
+        "name": "대왕암공원",
+        "category": ["공원", "관광지"],
+        "description": "바다와 기암괴석이 어우러진 해안 공원",
+        "address": "울산 동구 등대로 95",
+        "hours": "매일 00:00 - 24:00",
+        "closed": "연중무휴",
+        "extra_info": "입장료 무료\n1일 주차요금 10,000원\n주차요금 기본 20~30분 500원\n기본 초과 시 추가요금 (10분 이내) 200원\n기본 초과 시 추가요금 (20분 이내) 400원\n기본 초과 시 추가요금 (30분 이내) 500원\n기본 초과 시 추가요금 (1시간 이내) 1,000원",
+        "img_src": "https://raw.githubusercontent.com/roseofparis2/my-city/main/spot15.jpg"
       }
     ]
   }
 ]
+
